@@ -1,39 +1,61 @@
-xian:
-print the title
-create a variable named position. have it equals to ""
+Clinical & Patient Management System
 
-(inside the while loop):
-print the title
-print "admin or User mode"
+A Python-based CLI application designed to manage hospital workflows, administrative services, patient registration, resource allocation, and billing operations.
+Features & System Overview
 
-if its an admin, proceed to 2 options, clinical information system and system for clinical support services.
-
-if it is a User/Patient, proceed to pms
-have it print patient registration application, client-resource management application,
-charging, billing & payment application
+The application features a role-based navigation flow supporting two primary access modes: Admin Mode and User/Patient Mode.
 
 
-aira: 
-create 2 variable for the pra and the crma
+Division of Labor & Team Responsibilities
 
-if the user chooses the pra(patient registration application):
-have it print these
+    Xian (Main Menu & Control Flow)
 
-1. client registration
-2. visit registration
+        Title printing and screen header rendering.
 
-same with this crma(client-resource management application):
-print these
+        Session tracking via position variable initialization.
 
-1. appoints and scheduling
-2. resource allocation
-3. patient tracking
+        Main application execution loop (while loop).
 
+        Access mode routing (Admin Mode vs. User/Patient Mode).
 
-prince:
+        Displaying primary PMS options (PRA, CRMA, CBPA).
 
-import the json file
+    Aira (Patient Sub-module Logic)
 
-create lists
-create functions
-and then make it work type shi
+        Variable initialization for PRA and CRMA state management.
+
+        Handling Patient Registration Application (PRA) choices:
+
+            Client Registration
+
+            Visit Registration
+
+        Handling Client-Resource Management Application (CRMA) choices:
+
+            Appointments and Scheduling
+
+            Resource Allocation
+
+            Patient Tracking
+
+    Prince (Backend & Data Integration)
+
+        JSON file I/O operations for persistent data storage.
+
+        Data structures implementation (lists and dictionaries).
+
+        Core functional backend implementation (def blocks).
+
+        System integration and full program execution.
+
+Data Persistence
+
+The system imports and reads from a structured JSON file to store, update, and retrieve patient records, scheduled appointments, and resource allocations dynamically.
+Usage
+
+    Ensure Python 3.14 is installed on your system.
+
+    Place main.py and the target .json data file in the same directory.
+
+    Run the application via terminal:
+    python main.py
