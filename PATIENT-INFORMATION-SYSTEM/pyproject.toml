@@ -1,0 +1,9 @@
+[project]
+name = "patient-information-system"
+version = "0.1.0"
+description = "Create a Patient Information System."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "pyinstaller>=6.21.0",
+]
